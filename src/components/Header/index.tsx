@@ -68,7 +68,7 @@ const Header = () => {
                 } `}
               >
                 <img
-                  src="/images/logo/logo-fixmytyre.png"
+                  src="/images/logo/logo-fixmytyre.jpg"
                   alt="Fix My Tyre"
                   className="-my-4 h-28 w-auto object-contain xl:h-32"
                 />
